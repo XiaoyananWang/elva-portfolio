@@ -2,7 +2,7 @@ import type { ComponentType } from "react";
 import type { StaticImageData } from "next/image";
 import {
   Code, Folder, Globe, House, Images, KeyRound, Copy, Database, Search,
-  ListTodo, MessageCircle, PencilLine, Sparkles, ChartPie, Boxes, Tags, Layers,
+  ListTodo, MessageCircle, PencilLine, Sparkles, ChartPie, Boxes, Tags, Layers, TrendingUp, Users, CreditCard, LayoutDashboard
 } from "lucide-react";
 import { GithubIcon } from "@/components/BrandIcons";
 import { site } from "@/data/site";
@@ -13,7 +13,7 @@ import promptopiaImg from "@/public/images/promptopia-feed.jpg";
 import promptopiaCreateImg from "@/public/images/promptopia-create.jpg";
 import promptopiaProfileImg from "@/public/images/promptopia-profile.jpg";
 import pokiImg from "@/public/images/pokimall-app.jpg";
-import soloSprintImg from "@/public/images/solo-sprint.jpg";
+
 
 /* ---------- Types: the "shape" every project must follow ---------- */
 
@@ -241,42 +241,54 @@ export const projects: Project[] = [
     tagline: "Product work · case study",
     kind: "Product work · Case study",
     summary:
-      "An online shopping app for Japanese and Korean beauty and lifestyle products. As Product Manager, I worked between design, our developers and Moneris on payments.",
+      "An online shopping app for Japanese and Korean beauty and lifestyle products. As Product Manager, I led a team of 10 from requirements to launch.",
     tags: ["Product management", "Ecommerce", "Payments integration"],
     image: pokiImg,
     imageAlt: "Poki Mall shopping app screens on phones",
     readMoreLabel: "Read case study",
     detail: {
       intro:
-        "Poki Mall is an online shopping app by Pocket Buy Inc., selling Japanese and Korean skin care, cosmetics and lifestyle products. I was the Product Manager, working between our designer, our developers and our payment provider.",
+        "Poki Mall is an online shopping app by Pocket Buy Inc., selling Japanese and Korean skin care, cosmetics and lifestyle products. I was the Product Manager, leading a team of designers, mobile and web developers through a new version of the app, from the first requirements to launch.",
       hero: { type: "image" },
       facts: [
         { label: "Role", value: "Product Manager" },
-        { label: "When", value: "2021 – [END]" },
+        { label: "When", value: "2021" },
         { label: "Company", value: "Pocket Buy Inc." },
-        { label: "Worked with", value: "Design, developers, Moneris" },
+        { label: "Team", value: "10 people: design, mobile & web" },
       ],
       sections: [
+        {
+          type: "features",
+          title: "Highlights",
+          items: [
+            { icon: TrendingUp, title: "~30% revenue growth", text: "The new version of the app launched on schedule and helped grow revenue by about 30%." },
+            { icon: Users, title: "Team of 10", text: "Led a designer and our mobile and web developers through the whole cycle, from requirements to release." },
+            { icon: CreditCard, title: "Payment bug fixed in 2 weeks", text: "Tracked down a payment bug that had cost around $10,000, working with our developers and Moneris’ engineers." },
+            { icon: LayoutDashboard, title: "Admin portal", text: "Specified a web portal so staff could update prices, photos and product details without a developer." },
+          ],
+        },
         {
           type: "columns",
           items: [
             {
               title: "What I did",
               body: [
-                "Helped design and launch a new version of our mobile shopping app.",
-                "Designed a web platform for our internal staff.",
-                "Coordinated the Moneris payment integration: worked with Moneris’ developers and our in-house team to connect the APIs and work through the documentation.",
+                "Wrote the requirements, user stories and acceptance criteria for each feature, and managed the releases through launch.",
+                "Designed a web-based admin portal for our internal staff to manage the product catalogue that feeds the shopping app.",
+                "Led the investigation into a critical payment bug: read the Moneris API documentation with our developers, checked the request and response parameters, and took the hard questions to Moneris’ engineers.",
+                "Wrote the specs and documentation that kept design and development on the same page, so less work had to be redone.",
               ],
             },
-            { title: "Result", body: "[WHAT SHIPPED OR CHANGED: launch, number of users, a metric you’re proud of]" },
+            {
+              title: "What I learned",
+              body: [
+                "Clear acceptance criteria save time. When “done” is written down, designers and developers build the same thing.",
+                "Reading API documentation is a real skill. The payment bug was hidden in the details of a request, not in the app’s screens.",
+                "The best tools for staff are the ones that remove a step, like updating a price without waiting for a developer.",
+                "Working this closely with developers is what made me want to write the code myself.",
+              ],
+            },
           ],
-        },
-        {
-          type: "imageBlock",
-          title: "Solo Sprint",
-          body: "A warehouse and delivery app: [ONE OR TWO LINES ON WHAT IT WAS AND YOUR PART IN IT].",
-          image: soloSprintImg,
-          alt: "Solo Sprint warehouse app screens on phones",
         },
         { type: "note", text: "App designs by Emily Huang, UX/UI designer." },
       ],

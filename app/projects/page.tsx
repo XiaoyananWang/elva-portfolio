@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ExternalLink, Folder, MonitorSmartphone } from "lucide-react";
+import { ExternalLink, Folder } from "lucide-react";
 import Eyebrow from "@/components/Eyebrow";
 import ProjectCard from "@/components/ProjectCard";
 import { practiceProjects, projects } from "@/data/projects";
@@ -62,9 +62,12 @@ export default function ProjectsPage() {
                 rel="noopener noreferrer"
                 className="flex h-full flex-col gap-3 rounded-3xl border border-line bg-white p-4 transition hover:-translate-y-1 hover:shadow-lg"
               >
-                <span className="flex aspect-[4/3] items-center justify-center rounded-2xl bg-lavender-tint">
-                  <MonitorSmartphone size={28} className="text-purple" aria-hidden="true" />
-                </span>
+                <Image
+                  src={item.cover}
+                  alt=""
+                  sizes="(min-width: 1024px) 220px, (min-width: 640px) 50vw, 100vw"
+                  className="aspect-[4/3] w-full rounded-2xl border border-line object-cover object-top"
+                />
                 <span className="flex items-start justify-between gap-2">
                   <span>
                     <span className="block font-semibold">{item.title}</span>

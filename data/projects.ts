@@ -14,6 +14,12 @@ import promptopiaCreateImg from "@/public/images/promptopia-create.jpg";
 import promptopiaProfileImg from "@/public/images/promptopia-profile.jpg";
 import pokiImg from "@/public/images/pokimall-app.jpg";
 
+import todoCover from "@/public/images/practice/todo.jpg";
+import tokyoCover from "@/public/images/practice/tokyo.jpg";
+import googleCover from "@/public/images/practice/google-clone.jpg";
+import counterCover from "@/public/images/practice/passenger-counter.jpg";
+import cardCover from "@/public/images/practice/business-card.jpg";
+
 
 /* ---------- Types: the "shape" every project must follow ---------- */
 
@@ -298,15 +304,15 @@ export const projects: Project[] = [
 
 /* ---------- Smaller practice projects ---------- */
 
-export type PracticeProject = { title: string; stack: string; href: string };
+export type PracticeProject = { title: string; stack: string; href: string; cover: StaticImageData };
 
-// These live in public/practice/… (we add the files in step 8)
+// The projects themselves live in public/practice/<folder>/index.html
 export const practiceProjects: PracticeProject[] = [
-  { title: "Todo App", stack: "React, localStorage", href: "#" },
-  { title: "Tokyo Travel Guide", stack: "HTML, CSS", href: "/practice/tokyo/index.html" },
-  { title: "Google Homepage Clone", stack: "HTML, CSS", href: "/practice/google-clone/index.html" },
-  { title: "Passenger Counter", stack: "JavaScript", href: "/practice/passenger-counter/index.html" },
-  { title: "Digital Business Card", stack: "HTML, CSS", href: "/practice/business-card/index.html" },
+  { title: "Todo App", stack: "React, localStorage", href: "/practice/todo/index.html", cover: todoCover },
+  { title: "Tokyo Travel Guide", stack: "HTML, CSS", href: "/practice/tokyo/index.html", cover: tokyoCover },
+  { title: "Google Homepage Clone", stack: "HTML, CSS", href: "/practice/google-clone/index.html", cover: googleCover },
+  { title: "Passenger Counter", stack: "JavaScript", href: "/practice/passenger-counter/index.html", cover: counterCover },
+  { title: "Digital Business Card", stack: "HTML, CSS", href: "/practice/business-card/index.html", cover: cardCover },
 ];
 
 export function getProject(slug: string) {

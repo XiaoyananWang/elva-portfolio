@@ -176,23 +176,26 @@ export const projects: Project[] = [
     slug: "promptopia",
     title: "Promptopia",
     tagline: "Full-stack AI prompt-sharing app",
-    kind: "Full-stack app",
+    kind: "Full-stack app · Live",
     summary:
       "A community for sharing AI prompts. Sign in with Google, post a prompt, search by tag or user, and copy anything with one click.",
     tags: ["Next.js", "NextAuth", "MongoDB", "Tailwind CSS"],
     image: promptopiaImg,
     imageAlt: "Promptopia home feed with search and prompt cards",
-    cardAction: { label: "Code", href: site.github, variant: "outline", icon: GithubIcon },
+    cardAction: { label: "Live demo", href: "https://promptopia-two.vercel.app", variant: "outline", icon: Globe },
     detail: {
       intro:
         "Promptopia is a community app for sharing AI prompts. Sign in with Google, post a prompt with a tag, find prompts by keyword, tag or person, and copy any of them with one click.",
-      actions: [{ label: "Code", href: site.github, variant: "outline", icon: GithubIcon }],
+      actions: [
+        { label: "Live demo", href: "https://promptopia-two.vercel.app", variant: "dark", icon: Globe },
+        { label: "Code", href: "https://github.com/XiaoyananWang/promptopia", variant: "outline", icon: GithubIcon },
+      ],
       hero: { type: "image" },
       facts: [
         { label: "Type", value: "Full-stack web app" },
         { label: "Built with", value: "Next.js, MongoDB" },
         { label: "Sign-in", value: "Google, with NextAuth" },
-        { label: "Status", value: "Deploying soon" },
+        { label: "Status", value: "Live" },
       ],
       sections: [
         {

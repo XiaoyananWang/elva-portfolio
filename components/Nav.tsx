@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import { Home, User, Folder, Mail, Menu, X } from "lucide-react";
 import CatLogo from "@/components/CatLogo";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
 import { site } from "@/data/site";
+import SocialLink from "@/components/SocialLink"
 
 const links = [
     { href: "/", label: "Home", icon: Home },
@@ -95,19 +96,5 @@ export default function Nav() {
                 </nav>
             )}
         </header>
-    );
-}
-
-function SocialLink({ href, label, children }: { href: string; label: string; children: ReactNode }) {
-    return (
-        <a
-            href={href}
-            target="_blank" // opens in a new tab
-            rel="noopener noreferrer"
-            aria-label={label}
-            className="flex size-11 items-center justify-center rounded-full border border-line bg-white transition-colors hover:bg-lavender-tint"
-        >
-            {children}
-        </a>
     );
 }

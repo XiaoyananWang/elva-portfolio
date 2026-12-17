@@ -12,6 +12,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://elvawang.vercel.app"),
   title: "Elva Wang · Software Developer",
   description:
     "Elva Wang is a full-stack developer in Ontario, building with Next.js, React, TypeScript and Node.js. See her projects and get in touch.",

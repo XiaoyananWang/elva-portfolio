@@ -14,9 +14,8 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Elva Wang · Software Developer",
   description:
-    "Elva Wang, a product-minded full-stack developer in Kitchener, Ontario. Projects, about me and contact.",
+    "Elva Wang is a full-stack developer in Ontario, building with Next.js, React, TypeScript and Node.js. See her projects and get in touch.",
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
